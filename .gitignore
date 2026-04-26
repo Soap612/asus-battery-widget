@@ -1,0 +1,16 @@
+# Binaries
+AsusBatteryWidget.exe
+*.exe
+*.dll
+
+# Logs and temp files
+log.txt
+qc
+query
+
+# Directories
+dist/
+scratch/
+.gemini/
+bin/
+obj/
